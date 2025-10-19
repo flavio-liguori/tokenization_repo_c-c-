@@ -1,0 +1,3 @@
+# minimal requirements; script uses only stdlib but git is required for cloning
+# If you want faster parsing, consider adding tree-sitter bindings:
+# tree_sitter
